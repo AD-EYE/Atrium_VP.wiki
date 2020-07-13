@@ -8,9 +8,7 @@ Capella : https://www.eclipse.org/capella/download.html
 
 Capella Studio : https://www.eclipse.org/capella/download.html (same link, but at the bottom of the page)
 
-This wiki page has been written using Capella version 1.4.0 and Capella Studio version 1.4.0. You can always migrate your Capella project if you are not using the right version as shown below :
-
-[[Images/migration_capella.png]]
+This wiki page has been written using Capella version 1.4.0 and Capella Studio version 1.4.0.
 
 ## Creating a new viewpoint
 In Capella studio, create a new DSL viewpoint project, targeting the Capella platform :
