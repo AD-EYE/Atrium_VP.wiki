@@ -1,0 +1,1 @@
+All the examples online create instances in their viewpoints using the factory design pattern.
