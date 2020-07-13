@@ -3,9 +3,10 @@ Welcome to the Atrium_VP wiki!
 This wiki is made out of two parts. The first part describes how to create and use viewpoints in general, meanwhile the second part focuses on the Atrium viewpoint developed here.
 
 # Summary
-## Creating viewpoints
-### Getting started
+### Creating viewpoints
+* [Getting started](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella)
 
-## The Atrium Viewpoint 
-###TBD
+
+### The Atrium Viewpoint 
+TBD
 
