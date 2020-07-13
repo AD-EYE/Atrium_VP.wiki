@@ -5,6 +5,7 @@ This wiki is made out of two parts. The first part describes how to create and u
 # Summary
 ### Creating viewpoints
 * [Getting started](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella)
+* [Find documentation](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Documentation-and-Syntax-for-developing-viewpoints)
 
 
 ### The Atrium Viewpoint 
