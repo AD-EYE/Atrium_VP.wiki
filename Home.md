@@ -9,5 +9,6 @@ This wiki is made out of two parts. The first part describes how to create and u
 
 
 ### The Atrium Viewpoint 
-TBD
+* [Structure of the code]
+* [Using the Atrium Viewpoint]
 
