@@ -8,4 +8,4 @@ This page is made to gather all the pieces of information found on the web, as w
 
 ## Important tips
 * The auto-completion feature (CTRL+SPACE) is the most reliable source of information, as well as a huge time saving.
-* The examples you can find online, such as BasicPerfo or BasicPrice, use the Factory Design Patern. Even if it is not fully respected until the end of the development of those examples, it could be useful to understand the logic behind that.
+* The examples you can find online, such as BasicPerfo or BasicPrice, use the [Factory Design Pattern](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Factory-design-pattern). Even if it is not fully respected until the end of the development of those examples, it could be useful to understand the logic behind that.
