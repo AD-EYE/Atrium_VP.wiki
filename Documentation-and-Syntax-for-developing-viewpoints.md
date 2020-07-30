@@ -7,4 +7,5 @@ This page is made to gather all the pieces of information found on the web, as w
 * the code source of the 4 viewpoints that we can download from the Capella website : https://www.eclipse.org/capella/addons.html
 
 ## Important tips
-* The auto-completion feature (CTRL+SPACE) is the most reliable source of information, as well as a huge time saving. 
+* The auto-completion feature (CTRL+SPACE) is the most reliable source of information, as well as a huge time saving.
+* The examples you can find online, such as BasicPerfo or BasicPrice, use the Factory Design Patern. Even if it is not fully respected until the end of the development of those examples, it could be useful to understand the logic behind that.
