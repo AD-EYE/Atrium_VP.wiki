@@ -9,6 +9,7 @@ This wiki is made out of two parts. The first part describes how to create and u
 
 
 ### The Atrium Viewpoint 
+* [Cloning, opening and compiling this project]
 * [Structure of the code]
 * [Using the Atrium Viewpoint]
 
