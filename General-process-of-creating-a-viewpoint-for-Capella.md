@@ -1,5 +1,5 @@
 ##  Goal
-The purpose of this page is to describe how to add in Capella the viewpoints that you want. 
+The purpose of this page is to describe how to add in Capella the wanted viewpoints. 
 
 ##  Software
 Two softwares will be used : Capella and Capella Studio.
