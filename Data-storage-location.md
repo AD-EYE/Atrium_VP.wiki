@@ -1,0 +1,9 @@
+After running the Atrium process (or at least some iterations of it), the Atrium UI generate some objects, such as CFA, Assumptions ... That data is stored in the capella file .melodymodeler.
+
+### Lists
+Each Atrium element (Assumption, CFA, DG, sDG, DA, Failure, ODD and FR) are stored inside lists. This has been chosen to improve the readability and the export of the generation.
+Those lists can be found in the Capella project explorer, under Logical Architecture > Structure. Each elements can be accessed and modified from here. The lists can also be displayed on a LAB diagram but that is not very usefull, so consider using ctrl+h while selecting all the lists to hide thoses. 
+
+
+### The melodymodeler
+That file is basically the description of the EMF. The project explorer in Capella describes roughly what is is written in this XML file.
