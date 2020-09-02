@@ -13,5 +13,7 @@ This wiki is made out of two parts. The first part describes how to create and u
 * [Using the Atrium Viewpoint](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Using-the-Atrium-Viewpoint)
 * [Data Storage Location](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Data-storage-location)
 
-* [Structure of the code]
-
+### The Atrium Process Code
+* Files structure
+* Using Netbeans
+* Documentation
