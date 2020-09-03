@@ -14,6 +14,6 @@ This wiki is made out of two parts. The first part describes how to create and u
 * [Data Storage Location](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Data-storage-location)
 
 ### The Atrium Process Code
-* Files structure
+* [File structure](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/File-structure)
 * Using Netbeans
 * Documentation
