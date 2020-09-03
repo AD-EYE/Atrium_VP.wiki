@@ -7,5 +7,8 @@ There are no big surprises in that folder which corresponds to what was describe
 * Diagram.vptext is describing how the list are sometimes displayed on a LAB. Most importantly, some OpenAction are created at the bottom of that file, which are described in the second folder of the project. The main OpenAction is openSwing, which will, as the label describes, open the Atrium UI.
 
 ## Design Folder
-
+Four packages are contained inside that folder :
+* The package org.polarsys.capella.vp.atrium.design.service.tools contains the OpenActionService.java file that contains the called functions (especiallly openSwing). Then OpenSwing creates the AtriumProcess object that use the 4 other files in that package.
+* The packages org.polarsys.capella.vp.atrium.design.service.tools and org.polarsys.capella.vp.atrium.design.service.edges contains some files that implement a behavior of a specific Capella object each (Container, Node (LF), Assumption, Functional exchange). That behavior (a color change) is mostly unused for now, but the feature still exist.
+* Finally the package  org.polarsys.capella.vp.atrium.design contains a auto-generated code Activator.java that has not been modified.
 
