@@ -12,3 +12,5 @@ Four packages are contained inside that folder :
 * The packages org.polarsys.capella.vp.atrium.design.service.tools and org.polarsys.capella.vp.atrium.design.service.edges contains some files that implement a behavior of a specific Capella object each (Container, Node (LF), Assumption, Functional exchange). That behavior (a color change) is mostly unused for now, but the feature still exist.
 * Finally the package  org.polarsys.capella.vp.atrium.design contains a auto-generated code Activator.java that has not been modified.
 
+Thus, only one package has to be documented : org.polarsys.capella.vp.atrium.design.service.tools. The 5 files and their contents are described in the next section.
+
