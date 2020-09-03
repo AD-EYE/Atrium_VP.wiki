@@ -26,3 +26,7 @@ Here the whole display of the tab depends on the Design Goal selection in the co
 
 ### 4. Linking DG and Assumptins to CFA
 This tab is based on the same scheme as the last one, except for the addition of an extra combo box. Indeed, CFA are linked with a unique Design Goal that can be chosen with the corresponding combo box.
+
+## Using ElementNewDevelopment and ElementLegacy
+Those two methods are meant to declare one Capella Element as "New Development" or "Legacy", according to the Atrium syntax. Visually, the Atrium viewpoint display the "New Development" elements in red and "Legacy" elements in green.
+So, clicking on "ElementNewDevelopment" then on a capella element will paint this element in red. This feature is not used much, but the purpose of that was to declare an element as "New Development" or "Legacy" programmatically with the Atrium UI. So for now only the visual part is coded.
