@@ -1,6 +1,6 @@
 Welcome to the Atrium_VP wiki!
 
-This wiki is made out of two parts. The first part describes how to create and use viewpoints in general, meanwhile the second part focuses on the Atrium viewpoint developed here.
+This wiki is made out of two parts. The first part describes how to create and use viewpoints in general, meanwhile the second part focuses on the Atrium viewpoint developed here. It firstly describes how to use it, and then how it is coded.
 
 # Summary
 ### Creating viewpoints
