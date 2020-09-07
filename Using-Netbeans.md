@@ -12,7 +12,7 @@ This project is made out of 3 .java files.
 * EditingAssusmptions.java
 * EditingPanel.java
 
-![](images/NetbeansProject.jpg)
+![](Images/NetbeansProject.jpg)
 
 Each files can either be viewed as "Design" or "Source". The goal of Netbeans is to edit by drag-and-dropping the frame in the "Design" view, while the code is being generated in "Source".
 
