@@ -10,6 +10,8 @@ Capella Studio : https://www.eclipse.org/capella/download.html (same link, but a
 
 This wiki page has been written using Capella version 1.4.0 and Capella Studio version 1.4.0.
 
+An additional software has been used to generated automatically UI related code : Netbeans, describe in its own [wiki page](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Using-Netbeans).
+
 ## Creating a new viewpoint
 In Capella studio, create a new DSL viewpoint project, targeting the Capella platform :
 
