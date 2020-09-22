@@ -2,7 +2,7 @@
 The purpose of this page is to describe how to add in Capella the wanted viewpoints. 
 
 ##  Software
-Two softwares will be used : Capella and Capella Studio.
+Two softwares will be used : Capella and Capella Studio. Java version jre-8u221 is mandatory to run Capella, and can be downloaded on the Oracle website.
 
 Capella : https://www.eclipse.org/capella/download.html
 
