@@ -11,8 +11,9 @@ However, trouble can happen opening the Atrium project, and here is the troubles
 5. Import project -> directory inside workspace -> Atrium_VP
 
 ## Compiling the project
-With a right click on the small vptext file, the project can be compiled with "Generate Viewpoint". However, some errors might appear, that are easy to solve (check the "problem" view) : 
-### Missing src folder
-Two folders might lack a src folder. Just creating  two empty folders named "src" by right-clicking on each folder and Eclipse will solve the issue.
+With a right click on the small vptext file, the project can be compiled with "Generate Viewpoint". However, some errors might appear, that are easy to solve (check the "problem" view) :
 ### "Generate Viewpoint" not appearing
 That option only appear on the Atrium.spec.vptext file. However, it is sometimes not recognize as a file describing a viewpoint. If the keyword "Viewpoint" is not recognize by Eclipse (red line under the word), close and reopen the folder in the Project Explorer, it should fix the issue.
+
+## Packaging the viewpoint
+Once the viewpoint is generated, it can be packaged in placed in the Capella dropin folder. HOw to package the viewpoint is described [there](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella#generating-testing-packaging).
