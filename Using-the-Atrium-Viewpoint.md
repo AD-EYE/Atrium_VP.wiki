@@ -14,6 +14,7 @@ It is  made out of 4 tabs (listed from right to left):
 
 ### 1. Edit Assumptions, ODD, FR
 First, note that all Capella Element in the EMF are listed in a list on the bottom right corner. Those element will be coupled with Failure mode (the list above) to create Component Failure Alternative. **However, the creation will occur only when the UI starts.** (and it may take some time (~10sec) depending on the number of Capella elements and failure modes that are being processed).
+
 All four other lists (Assumptions, Operational Design Domain, Functional Requirements and Failure), are filled simply using the different buttons. Additionally, double-clicking on any element will open an editing window.
 The creation of ODD or FR will automatically proceed to the creation of an assumption. The two objects will be linked forever, that is to say that the deletion of one of the two elements will lead to the deletion of the other.
 
