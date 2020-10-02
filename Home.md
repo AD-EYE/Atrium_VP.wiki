@@ -11,7 +11,7 @@ This wiki is made out of two parts. The first part describes how to create and u
 ### The Atrium Viewpoint 
 * [Cloning, opening and compiling this project](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Cloning,-Opening-and-Compiling-this-project)
 * [Using the Atrium Viewpoint](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Using-the-Atrium-Viewpoint)
-* [Data Storage Location](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Data-storage-location)
+* [Data Storage Location](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Data-storage-in-the-model)
 
 ### The Atrium Process Code
 * [File structure](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/File-structure)
