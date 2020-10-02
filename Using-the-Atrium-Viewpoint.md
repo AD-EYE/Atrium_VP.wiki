@@ -11,7 +11,8 @@ Once the viewpoint is correctly imported, a new tool named "Open Atrium UI" appe
 ![](Images/AtriumUI.jpg)
 
 It is  made out of 5 tabs (listed from right to left):
-### Tab4. 
+### Tab4. Linking CFA to Assumptions
+The comboBox at the top of the tab allows you to chose any created Assumptions. After that, all CFAs are sorted between linked and unlinked to that assumption. Thanks to the buttons, you can add a remove the link between a CFA and an Assumption.
 
 ### Tab3. Edit Assumptions, ODD, FR
 First, note that all Capella Element in the EMF are listed in a list on the bottom right corner. Those element will be coupled with Failure mode (the list above) to create Component Failure Alternative. **However, the creation will occur only when the UI starts.** (and it may take some time (~10sec) depending on the number of Capella elements and failure modes that are being processed).
