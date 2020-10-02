@@ -9,7 +9,7 @@ The folder AtriumGUI on this repository can and should be opened with Netbeans. 
 This project is made out of 3 .java files. 
 
 * AtriumProcess.java
-* EditingAssusmptions.java
+* EditingAssumptions.java
 * EditingPanel.java
 
 ![](Images/NetbeansProject.jpg)
