@@ -17,4 +17,3 @@ This wiki is made out of two parts. The first part describes how to create and u
 * [File structure](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/File-structure)
 * [Code description in org.polarsys.capella.vp.atrium.design.tools](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Code-description-in-org.polarsys.capella.vp.atrium.design.tools)
 * [Using Netbeans](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Using-Netbeans)
-* Documentation
