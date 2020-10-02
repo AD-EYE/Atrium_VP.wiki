@@ -1,4 +1,4 @@
-This is the source code of the Atrium Viewpoints. Thus, the viewpoint should be compiled and packaged before being used. Refer to [General process of creating a viewpoint for Capella](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella) to know how to do this.
+This repository contains the source code of the Atrium Viewpoint. Thus, the viewpoint should be compiled and packaged before being used. Refer to [General process of creating a viewpoint for Capella](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella) to know how to do this.
 
 However, trouble can happen opening the Atrium project, and here is the troubleshoot page.
 
