@@ -6,6 +6,7 @@ This page is made to gather all the pieces of information found on the web, as w
 * this one : https://wiki.eclipse.org/Capella/Tutorials/Extensibility/Edit
 * these two tutorials : www.youtu.be/lhNvmjHRa0o ("Viewpoint: the making of. Customizing Capella with Capella Studio in 20 minutes" and www.youtu.be/zvIzyDxAj1c ("Creation of viewpoint with Capella Studio 1.1")
 * the code source of the 4 viewpoints that are downloadable from the Capella website : https://www.eclipse.org/capella/addons.html
+* this repository is a good example as well...
 
 ## Important tips
 * The auto-completion feature (CTRL+SPACE) is the most reliable source of information, as well as a huge time saving.
