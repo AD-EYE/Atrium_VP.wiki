@@ -43,6 +43,6 @@ Note that a **_myViewpoint_.services.vtext** file can also be added to declare r
 
  4) Once you are done, right click on **_myViewpoint_.spec.vtext** and select "generate and package viewpoint". Copy and paste the generated folder in your Capella dropins folder.
 
- 5) Launch Capella, make sure the viewpoint manager is open with Window>Show View>Others...>Kitalpha>Viewpoints Manager. Then double click on the wanted diagram to select it. Reference your viewpoint by right-clicking on it and selecting "Reference" in the viewpoint manager, then enable the view of your viewpoint with the following icon as shown below. The tools you created should now appear in the palette, and you can place your nodes in the diagram the way you implemented it.
+ 5) Launch Capella, make sure the viewpoint manager is open with Window>Show View>Others...>Kitalpha>Viewpoints Manager. Then double click on the wanted diagram to select it. Reference your viewpoint by right-clicking on it and selecting "Reference" in the viewpoint manager, then enable the view of your viewpoint with the following icon as shown below. The tools you created should now appear in the palette, and clicking on those actions should trigger the wanted actions.
 
 [[Images/viewpoint_layer_button.png]]
