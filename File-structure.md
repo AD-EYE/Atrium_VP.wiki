@@ -8,7 +8,7 @@ There are no big surprises in that folder which corresponds to what was describe
 
 ## Design Folder
 Four packages are contained inside that folder :
-* The package org.polarsys.capella.vp.atrium.design.service.tools contains the OpenActionService.java file that contains the called functions (especiallly openSwing). Then OpenSwing creates the AtriumProcess object that use the 4 other files in that package.
+* The package org.polarsys.capella.vp.atrium.design.service.tools contains the OpenActionService.java file that contains the called functions (especiallly openSwing). Then OpenSwing creates the AtriumProcess object that uses the 4 other files in that package.
 * The packages org.polarsys.capella.vp.atrium.design.service.tools and org.polarsys.capella.vp.atrium.design.service.edges contains some files that implement a behavior of a specific Capella object each (Container, Node (LF), Assumption, Functional exchange). That behavior (a color change) is mostly unused for now, but the feature still exist.
 * Finally the package  org.polarsys.capella.vp.atrium.design contains a auto-generated code Activator.java that has not been modified.
 
