@@ -8,7 +8,7 @@ To understand how to use the viewpoint created there, it is mandatory to know wh
 ## Opening the UI
 Once the viewpoint is correctly imported, a new tool named "Open Atrium UI" appears in the palette. This will only appears while editing a [LAB] Logical Architecture Blank. Click on "Open Atrium UI" then click again on any Capella Element in the diagram. This will open the Atrium process UI. (Note that it will also add 7 containers on the diagram that could be hidden immediatly with ctrl+h while selecting them, see [Data storage location](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Data-storage-location) for more details.)
 
-![](images/AtriumUI.jpg)
+![](Images/AtriumUI.jpg)
 
 It is  made out of 5 tabs (listed from right to left):
 ### Tab4. 
