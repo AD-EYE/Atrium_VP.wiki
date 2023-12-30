@@ -1,12 +1,12 @@
 This page explains how to use the Atrium viewpoint on Capella to apply the ATRIUM process. This is not the documentation of the code.
 
-If the viewpoint is not yet compiled, packaged, and imported in Capella, refer to [Cloning, Opening and Compiling this project](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Cloning,-Opening-and-Compiling-this-project) and then [General process of creating a viewpoint for Capella](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella) (packaging part).
+If the viewpoint is not yet compiled, packaged, and imported in Capella, refer to [Cloning, Opening and Compiling this project](https://github.com/AD-EYE/Atrium_VP/wiki/Cloning,-Opening-and-Compiling-this-project) and then [General process of creating a viewpoint for Capella](https://github.com/AD-EYE/Atrium_VP/wiki/General-process-of-creating-a-viewpoint-for-Capella) (packaging part).
 
 ## Atrium process
 To understand how to use the viewpoint created there, it is mandatory to know what is the Atrium Process. The easiest way is probably to read the paper "ATRIUM - Architecting Under Uncertainty".
 
 ## Opening the UI
-Once the viewpoint is correctly imported, a new tool named "Open Atrium UI" appears in the palette. This will only appears while editing a [LAB] Logical Architecture Blank. Click on "Open Atrium UI" then click again on any Capella Element in the diagram. This will open the Atrium process UI. (Note that it will also add 7 containers on the diagram that could be hidden immediatly with ctrl+h while selecting them, see [Data storage location](https://gits-15.sys.kth.se/AD-EYE/Atrium_VP/wiki/Data-storage-location) for more details.)
+Once the viewpoint is correctly imported, a new tool named "Open Atrium UI" appears in the palette. This will only appears while editing a [LAB] Logical Architecture Blank. Click on "Open Atrium UI" then click again on any Capella Element in the diagram. This will open the Atrium process UI. (Note that it will also add 7 containers on the diagram that could be hidden immediatly with ctrl+h while selecting them, see [Data storage location](https://github.com/AD-EYE/Atrium_VP/wiki/Data-storage-location) for more details.)
 
 ![](Images/AtriumUI.jpg)
 
